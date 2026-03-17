@@ -11,6 +11,7 @@ function Create({addTodo}) {
   }
     axios
       .post("http://localhost:3001/app", { task: task })
+      // .post("http://YOUR_SERVER_IP:3001/app", { task: task })
       .then((result) => {
         addTodo(result.data);
          setTask("");
